@@ -1,0 +1,18 @@
+Draft a QTD commodities commentary paragraph for {period_label} ({qtd_start} to {qtd_end}).
+
+BASE YOUR COMMENTARY SOLELY ON THESE PERFORMANCE FACTS:
+{facts_list}
+
+CRITICAL CONSTRAINTS:
+- Do NOT include any macro news, geopolitical events, weather events, or external market commentary.
+- Do NOT reference anything that cannot be directly read from the performance facts above.
+- News context is added in a separate step — your job is purely to narrate the numbers.
+
+STYLE AND STRUCTURE:
+- One paragraph, three to four sentences. Plain prose — no headers, bullets, or markdown.
+- Sentence 1 (required): "The commodities benchmark [rose/fell], [led by / weighed down by] [dominant sector from the facts]."
+- Sentence 2: Name the lead sector, state its contribution or return from the facts, and name 1–2 constituent movers.
+- Sentence 3: Address the main detractor or second notable sector using the actual figures.
+- Sentence 4 (optional): One additional constituent-level detail if it adds meaningful colour.
+- Register: formal, third-person. Active verbs: rallied, softened, fell, gained, weighed, rebounded.
+- Return only the paragraph — no preamble, no sign-off.

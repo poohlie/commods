@@ -1,0 +1,16 @@
+Enrich the following {label} commodities commentary paragraph with relevant macro and news context.
+
+Search for commodity market news between {qtd_start} and {qtd_end}. Focus on supply/demand developments, geopolitical events, central bank policy, weather, and sector-specific drivers that explain the price moves described below.
+
+Commentary to enrich:
+{draft}
+
+STYLE REFERENCE — the enriched output must read like this (same tone, register, and length):
+{style_block}
+
+Instructions:
+- Search for 1–2 key macro or news events within the date range that explain the narrative.
+- Weave the most relevant context naturally into the existing sentences — do not replace the quantitative content, only add colour.
+- The output must still be one paragraph of approximately three sentences.
+- Do not invent events. Only include context confirmed by search results.
+- Return only the enriched paragraph — no labels, no preamble, no sign-off.

@@ -1,0 +1,22 @@
+Draft a FYTD commodities commentary paragraph for {fytd_label} ({fytd_start} to {fytd_end}).
+
+BASE YOUR COMMENTARY SOLELY ON THESE FYTD PERFORMANCE FACTS:
+{fytd_facts}
+
+Current quarter ({period_label}) commentary for context:
+{qtd_draft}
+
+{prior_quarters_section}
+
+CRITICAL CONSTRAINTS:
+- Do NOT include any macro news, geopolitical events, weather events, or external market commentary.
+- Do NOT reference anything that cannot be directly read from the performance facts above.
+- News context is added in a separate step — your job is purely to narrate the numbers.
+
+STYLE AND STRUCTURE:
+- One paragraph, three to four sentences. Plain prose — no headers, bullets, or markdown.
+- Sentence 1 (required): "The commodities benchmark [rose/fell], [driven by / weighed down by] [dominant FYTD theme from the facts]."
+- Sentence 2: Summarise the full year-to-date picture. If prior quarter commentaries exist, synthesise the narrative arc (e.g. "X softened in Q1–Q2 before recovering in Q3") rather than restating each quarter.
+- Sentence 3: Name 1–2 key constituent movers with their contribution or return from the facts.
+- If this is Q1 (FYTD = QTD): the paragraph covers only one quarter — do not invent a multi-quarter arc.
+- Return only the paragraph — no preamble, no sign-off.
